@@ -1,0 +1,26 @@
+# Generated build artifacts
+dist/
+output/
+*.qcow2
+*.img
+*.ova
+*.vmdk
+*.tar
+*.tar.bz2
+*.tar.gz
+
+# Logs
+*.log
+
+# Backup extraction
+backup-extract/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Kilo / agent local state
+.kilo/
+.mimocode/
