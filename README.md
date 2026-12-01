@@ -1,7 +1,6 @@
 # NIGHTSHIFT
 
-NIGHTSHIFT is a deliberately vulnerable Alpine Linux virtual machine (VulNyx
-challenge) built as a bootable QEMU/VirtualBox disk image. It is designed as a
+NIGHTSHIFT is a deliberately vulnerable Alpine Linux virtual machine built as a bootable QEMU/VirtualBox disk image. It is designed as a
 penetration-testing exercise: starting from an unauthenticated network position,
 recover credentials from an exposed deployment artifact, gain a low-privileged
 shell, then escalate to root via a PATH-based privilege escalation in the
